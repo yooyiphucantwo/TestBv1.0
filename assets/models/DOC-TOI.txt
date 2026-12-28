@@ -1,0 +1,1 @@
+Đặt ansel.glb vào characters/ (tùy chọn).
