@@ -1,0 +1,1 @@
+Hiện game tự vẽ texture, chưa cần tệp.
